@@ -1,0 +1,16 @@
+{
+  "name": "json",
+  "version": "1.0.0",
+  "title": "مكتبة json للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (json).",
+  "entry": "json_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "json"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-json"
+}
