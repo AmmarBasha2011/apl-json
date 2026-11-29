@@ -40,5 +40,5 @@ JSON_HELP = [
 
 # Import detection
 IMPORT_NAME = "json"
-IMPORT_CHECK = "json\."
+IMPORT_CHECK = r"json\."
 IMPORT_STATEMENT = "import json"
