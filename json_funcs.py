@@ -18,6 +18,11 @@ JSON_FUNCS = {
     "لملف_جسون": "json.dump",
     "اقرأ_ملف_جسون": "_apl_json_load_file",
     "اكتب_ملف_جسون": "_apl_json_dump_file",
+    "اقرأ_جسون": "json.loads",
+    "اكتب_جسون": "json.dumps",
+    "ل_جسون": "json.dumps",
+    "من_جسون": "json.loads",
+    "من_ملف_جسون": "json.load",
 }
 
 JSON_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(JSON_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
